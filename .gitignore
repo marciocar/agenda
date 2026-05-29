@@ -1,0 +1,19 @@
+# Binários compilados
+/agenda-api
+*.exe
+*.out
+
+# Variáveis de ambiente (NUNCA commitar segredos)
+.env
+.env.*
+!.env.example
+
+# Cobertura e perfis
+*.test
+coverage.out
+*.prof
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
